@@ -1,0 +1,13 @@
+
+// Install bun for windows
+
+irm bun.sh/install.ps1 | iex
+
+// Version checker
+
+bun --version
+
+// set path for bun
+
+setx PATH "$($env:PATH);C:\Users\DELL\.bun\bin"
+
